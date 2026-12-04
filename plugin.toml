@@ -1,7 +1,7 @@
 schema = 1
 id = "hide-tabbar"
 name = "Hide Tab Bar"
-version = "0.3.0"
+version = "0.4.0"
 description = "Toggle the top tab bar on and off."
 icon = "eye-off"
 window = "window.luau"
